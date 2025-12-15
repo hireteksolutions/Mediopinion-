@@ -12,6 +12,7 @@ import { Avatar, AvatarFallback } from '@/components/ui/avatar';
 import { Heart, LogOut, Settings, User, Menu } from 'lucide-react';
 import { useState } from 'react';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
+import doctorprofiles from '@/pages/DoctorProfiles'
 
 export function Navbar() {
   const { user, logout } = useAuth();
@@ -59,12 +60,11 @@ export function Navbar() {
             >
               Home
             </Link>
-            <Link 
-              to="/doctors" 
-              className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
-            >
-              Find Doctors
-            </Link>
+           {/* <Link to="/DoctorProfiles" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors">
+            Find Doctors
+           </Link> */}
+            <Link to="/DoctorProfiles">Find Doctors</Link>
+
             <Link 
               to="/services" 
               className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
